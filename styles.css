@@ -3548,3 +3548,12 @@ h4,
   text-transform: uppercase;
   margin: 0 0 10px;
 }
+
+.btn-closed {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: rgba(255, 255, 255, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  box-shadow: none !important;
+}
